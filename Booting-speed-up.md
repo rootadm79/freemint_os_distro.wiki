@@ -1,0 +1,1 @@
+When booting, many utilities are loaded. Screen refreshing corresponding with colour depth. Set into your NVRAM 2 colour mode and booting speed will be increased. For this change can use eg. CT60config utility, no mother you have CT60 accelerator.
